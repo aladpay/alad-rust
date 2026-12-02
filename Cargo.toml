@@ -1,0 +1,18 @@
+[package]
+name = "alad"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Official Rust client for the Alad payments API (hosted checkout + payment verification)"
+license = "MIT"
+homepage = "https://alad.et"
+repository = "https://github.com/aladpay/alad-rust"
+keywords = ["alad", "payments", "ethiopia", "checkout"]
+categories = ["api-bindings"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "2.10", features = ["json"] }
+
+[dev-dependencies]

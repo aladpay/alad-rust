@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: "cargo"
+    directory: "/"
+    schedule: { interval: "daily", time: "08:30", timezone: "Africa/Addis_Ababa" }
+    groups: { minor-and-patch: { update-types: ["minor", "patch"] } }
+    commit-message: { prefix: "deps" }
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule: { interval: "daily", time: "08:30", timezone: "Africa/Addis_Ababa" }
+    groups: { actions: { patterns: ["*"] } }
+    commit-message: { prefix: "ci" }
