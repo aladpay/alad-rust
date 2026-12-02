@@ -55,6 +55,16 @@ if alad::webhook_is_paid(&event) {
 
 Webhooks are not yet signed — confirm with `get_checkout` before fulfilling.
 
+## Examples
+
+- [`examples/quickstart.rs`](examples/quickstart.rs) — create, fetch and verify.
+- [`examples/shop.rs`](examples/shop.rs) — a small web shop (dependency-free `std::net` server) with a
+  pay button, success page, webhook handler and a `/verify` endpoint.
+
+```bash
+ALAD_API_KEY=lk_test_... PUBLIC_URL=https://your-tunnel.example cargo run --example shop
+```
+
 ## License
 
 MIT
